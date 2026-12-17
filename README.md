@@ -1,9 +1,16 @@
-# My First Project
+# Day 3 Practice
 
-This is my first HTML  project
+## About
+My Python and GitHub learning project.
 
 ## Technologies Used
-- HTML
+- Python
+- Git
+- GitHub
+- VS Code
 
 ## Author
-C Prajith kumar
+C Prajith Kumar
+
+## Goal
+Preparing for campus placements.
